@@ -1,0 +1,1317 @@
+:root {
+  --primary: #CD2C58; /* Kuning Cerah */
+  --secondary: #E06B80; /* Merah Enerjik */
+  --accent: #FFC69D; /* Hijau Harapan */
+  --support: #FFE6D4; /* Biru Kepercayaan */
+  --bg: #ffffff; /* Background */
+  --text: #ffffff; /* Text */
+  --soft-gray: #7d7d7d; /* Soft Gray */
+  --primary-rgb: 205, 44, 88;
+  --secondary-rgb: 224, 107, 128;
+  --accent-rgb: 255, 198, 157;
+  --support-rgb: 255, 230, 212;
+  --bg-rgb: 255, 255, 255;
+  --text-rgb: 255, 255, 255;
+}
+
+a {
+  color: var(--support);
+  text-decoration: none;
+}
+
+.kosong {
+  height: 100px;
+  display: block;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  min-height: 1000px;
+  /* background: linear-gradient(
+    120deg,
+    var(--bg) 0%,
+    var(--support) 30%,
+    var(--accent) 60%,
+    var(--bg) 100%
+  ); */
+  background-attachment: fixed;
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* Prevent AOS animations from causing horizontal overflow */
+* {
+  box-sizing: border-box;
+}
+
+[data-aos] {
+  overflow: hidden;
+}
+
+/* Disable AOS horizontal animations on mobile to prevent overflow */
+@media (max-width: 767px) {
+  [data-aos="fade-left"],
+  [data-aos="fade-right"] {
+    transform: none !important;
+    opacity: 0;
+  }
+
+  [data-aos="fade-left"].aos-animate,
+  [data-aos="fade-right"].aos-animate {
+    transform: none !important;
+    opacity: 1;
+  }
+}
+
+nav {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  /* overflow-x: hidden; */
+}
+
+#bars {
+  display: none;
+  /* overflow-x: hidden; */
+}
+.navTombol i{
+  color: var(--primary);
+}
+.navbar {
+  box-shadow: 0 0px 10px rgba(var(--primary-rgb), 0.3);
+  background-color: rgba(var(--primary), 0.6);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 50px;
+  /* overflow-x: hidden; */
+}
+.logo h1 {
+  font-size: 28px;
+  color: var(--primary);
+  /* overflow-x: hidden; */
+}
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+  /* overflow-x: hidden; */
+}
+.nav-menu a {
+  list-style: none;
+  text-decoration: none;
+  color: var(--secondary);
+  font-size: 20px;
+  font-weight: 800;
+  transition: all 0.3s ease-in-out;
+  /* overflow-x: hidden; */
+}
+.nav-menu a:hover {
+  color: var(--primary);
+  /* overflow-x: hidden; */
+}
+.nav-menu a::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 3px;
+  background: var(--primary);
+  transform-origin: center;
+  transform: scale(0);
+  border-radius: 5px;
+}
+.nav-menu a:hover::after {
+  transform: scale(1);
+  width: 100%;
+  transition: width 0.3s;
+}
+.navTombol {
+  display: none;
+}
+.landPage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 120px;
+  /* overflow-x: hidden; */
+}
+.bagianKiri {
+  display: flex;
+  overflow: none;
+  gap: 15px;
+  flex-direction: column;
+  overflow: none;
+}
+.text {
+  font-size: 20px;
+  /* overflow-x: hidden; */
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.5;
+  color: var(--primary);
+}
+.text h1 span {
+  color: var(--accent);
+  /* overflow-x: hidden; */
+}
+.salam {
+  font-size: 58px;
+  /* overflow-x: hidden; */
+}
+
+.sosmed {
+  /* overflow-x: hidden; */
+  display: flex;
+  justify-content: start;
+  gap: 50px;
+  margin-top: 20px;
+  width: 500px;
+}
+.sosmed i {
+  font-size: 50px;
+  color: var(--accent);
+  /* overflow-x: hidden; */
+}
+.sosmed i:hover {
+  transform: scale(1.2);
+  transition: all 0.3s ease-in-out;
+}
+.sosmed span a i:hover {
+  color: var(--secondary);
+}
+.sosmed span1 a i:hover {
+  color: var(--secondary);
+}
+
+.btn {
+  display: flex;
+  justify-content: start;
+  /* overflow-x: hidden; */
+  gap: 50px;
+  margin-top: 30px;
+  padding: 15px 0px;
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 800;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.btn a button {
+  background-color: transparent;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  /* overflow-x: hidden; */
+  border: 4px solid var(--primary);
+  color: var(--primary);
+  font: 900 18px Arial, sans-serif;
+  /* filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.5)); */
+  box-shadow: 0 4px 10px rgba(var(--secondary-rgb), 0.3);
+  transition: all 0.5s ease-in-out;
+}
+
+.btn a button:hover {
+  background-color: var(--primary);
+  color: var(--bg);
+}
+.bagianKanan {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px; /* Berikan ruang cukup untuk animasi float */
+}
+.bagianKanan img {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  animation: float 5s ease-in-out infinite;
+  z-index: 100;
+}
+
+#Visi {
+  display: flex;
+  /* overflow-x: hidden; */
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.titleVisi {
+  max-width: 900px;
+  width: 90%;
+  margin: 100px auto 0;
+  background-color: var(--primary);
+  overflow-x: hidden;
+  color: var(--text);
+  padding: 5px 0;
+  border-radius: 30px;
+  text-align: center;
+}
+.titleVisi h1 {
+  font-size: 30px;
+  font-weight: bolder;
+  /* overflow-x: hidden; */
+}
+.visi {
+  max-width: 800px;
+  width: 100%;
+  margin: 50px auto 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  /* overflow-x: hidden; */
+  justify-content: center;
+}
+
+.visi .isi-visi {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: justify;
+  /* overflow-x: hidden; */
+  line-height: 1.5;
+  position: relative;
+  z-index: 1;
+  padding: 0 40px;
+  color: var(--secondary);
+}
+
+/* tanda kutip kiri */
+.visi .quote-left {
+  position: absolute;
+  left: -2px;
+  top: -50px;
+  font-size: 75px;
+  /* overflow-x: hidden; */
+  color: var(--secondary);
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+}
+
+/* tanda kutip kanan */
+.visi .quote-right {
+  position: absolute;
+  right: -2px;
+  bottom: -90px;
+  /* overflow-x: hidden; */
+  font-size: 90px;
+  color: var(--secondary);
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+}
+
+.awalMisi {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  /* overflow-x: hidden; */
+  width: 80vw;
+}
+.awalMisi h1 {
+  font-size: 36px;
+  font-weight: 800;
+  /* overflow-x: hidden; */
+  width: 50vw;
+  line-height: 1.5;
+  color: var(--primary);
+}
+
+.awalMisi button {
+  background-color: var(--primary);
+  color: var(--bg);
+  padding: 15px 25px;
+  border: 4px solid var(--primary);
+  border-radius: 30px;
+  cursor: pointer;
+  font: 900 20px Arial, sans-serif;
+  /* overflow-x: hidden; */
+  transition: all 0.5s ease-in-out;
+}
+
+.awalMisi button:hover {
+  background-color: transparent;
+  color: var(--primary);
+  border: 4px solid var(--primary);
+}
+
+.misi {
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 100px;
+  overflow: hidden;
+}
+
+.isiMisi {
+  width: 70vw;
+  padding: 20px;
+  display: flex;
+  /* overflow-x: hidden; */
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+  background: linear-gradient(
+    135deg,
+    rgba(var(--support-rgb), 0.95) 0%,
+    rgba(var(--accent-rgb), 0.85) 100%
+  );
+  border-radius: 50px 0px 0px 50px;
+  color: var(--primary);
+  /* overflow: hidden; */
+}
+.nomor {
+  background-color: var(--primary);
+  color: var(--bg);
+  font-weight: 800;
+  font-size: 40px;
+  width: 120px;
+  height: 70px;
+  display: flex;
+  overflow-x: hidden;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.isiMisi h1 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-x: hidden;
+  color: var(--primary);
+}
+
+.misi2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 100px;
+  margin-bottom: 100px;
+  overflow: hidden;
+  overflow-x: hidden;
+}
+.isiMisi2 {
+  width: 70vw;
+  padding: 20px;
+  display: flex;
+  flex-direction: row-reverse;
+  overflow-x: hidden;
+  align-items: center;
+  gap: 30px;
+  background: linear-gradient(
+    135deg,
+    rgba(var(--secondary-rgb), 0.95) 0%,
+    rgba(var(--primary-rgb), 0.85) 100%
+  );
+  border-radius: 0px 50px 50px 0px;
+  overflow: hidden;
+  color: var(--bg);
+}
+.nomor2 {
+  background-color: var(--secondary);
+  overflow-x: hidden;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 40px;
+  width: 120px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.isiMisi2 h1 {
+  font-size: 24px;
+  overflow-x: hidden;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--bg);
+}
+
+.proKer {
+  display: flex;
+  overflow-x: hidden;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 100px;
+}
+.titleProker {
+  /* overflow-x: hidden; */
+  text-align: center;
+  width: 60vw;
+  height: 100px;
+  background-color: var(--primary);
+  color: var(--text);
+  padding: 5px 0;
+  border-radius: 30px;
+}
+
+.titleProker h1 {
+  /* overflow-x: hidden; */
+  font-size: 30px;
+  font-weight: bolder;
+}
+
+.wrapper {
+  overflow-x: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 50px;
+  width: 90vw;
+}
+
+.judulProker1 {
+  background-color: var(--secondary);
+  width: 300px;
+  height: 175px;
+  border-radius: 30px;
+  display: flex;
+  /* overflow-x: hidden;x  */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  gap: 20px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+.judulProker2 {
+  background-color: var(--primary);
+  width: 300px;
+  height: 175px;
+  border-radius: 30px;
+  /* overflow-x: hidden; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  gap: 20px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+
+.judulProker1 h1,
+.judulProker2 h1 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--bg);
+}
+
+.judulProker1:hover {
+  background-color: var(--primary);
+  transform: scale(1.05);
+  color: var(--bg);
+}
+
+.judulProker2:hover {
+  background-color: var(--secondary);
+  transform: scale(1.05);
+  color: var(--bg);
+}
+.judulProker1 button,
+.judulProker2 button {
+  background-color: var(--bg);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  width: 250px;
+  color: var(--primary);
+  padding: 5px 5px;
+  margin-top: -15px;
+  border: 4px solid var(--bg);
+  border-radius: 30px;
+  cursor: pointer;
+  font: 900 18px Arial, sans-serif;
+  transition: all 0.5s ease-in-out;
+}
+.judulProker1 button:hover,
+.judulProker2 button:hover {
+  background-color: var(--primary);
+  color: var(--bg);
+  border: 4px solid var(--bg);
+}
+
+.judulProker1 button .arrow,
+.judulProker2 button .arrow {
+  margin-left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary);
+  border-radius: 50%;
+  padding: 13px;
+}
+.judulProker1 .arrow i,
+.judulProker2 .arrow i {
+  font-size: 20px;
+  color: var(--bg);
+}
+.isiProker1,
+.isiProker2 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(3px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  opacity: 0%;
+  transition: all 0.3s ease-in-out;
+  pointer-events: none;
+}
+
+.aktif {
+  opacity: 100%;
+  pointer-events: all;
+}
+
+.isiProker1 .background1,
+.isiProker2 .background2 {
+  background-color: var(--bg);
+  width: 40%;
+  height: 40%;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 50px;
+  position: relative;
+}
+
+.isiProker1 .background1 h1,
+.isiProker2 .background2 h1 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--primary);
+}
+.isiProker1 .background1 .tutup,
+.isiProker2 .background2 .tutup {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: var(--primary);
+  color: var(--bg);
+  padding: 5px 5px;
+  border-radius: 30px;
+  cursor: pointer;
+  font: 700 16px Arial, sans-serif;
+  transition: all 0.5s ease-in-out;
+  border: 4px solid var(--primary);
+}
+.isiProker1 .background1 .tutup:hover,
+.isiProker2 .background2 .tutup:hover {
+  background-color: var(--bg);
+  color: var(--primary);
+  border: 4px solid var(--primary);
+}
+
+.footer {
+  background-color: var(--text);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  padding: 20px 0;
+  color: var(--bg);
+  margin-top: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  border-top: 5px solid var(--secondary);
+  display: flex;
+}
+
+/* CSS untuk Footer */
+footer {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  background-color: var(--secondary);
+  color: var(--text);
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  height: auto;
+  gap: 75px;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.sosmedFooter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.nav-menu span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 20px;
+  transition: all 0.3s ease-in-out;
+  margin-top: -20px;
+}
+.nav-menu span a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 800;
+  transition: all 0.3s ease-in-out;
+}
+
+.sosmedFooter a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 32px;
+}
+.sosmedFooter i:hover {
+  color: var(--accent);
+  transform: scale(1.2);
+  transition: all 0.3s ease-in-out;
+}
+.sosmedFooter span a i:hover {
+  color: var(--primary);
+}
+.sosmedFooter span1 a i:hover {
+  color: var(--primary);
+}
+.copyright {
+  border-top: 2px solid var(--primary);
+  padding-top: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--accent);
+}
+.copyright p {
+  margin: 0;
+  font-size: 20px;
+}
+
+.logo img {
+  width: 300px;
+  /* Sesuaikan ukuran logo */
+}
+/* tampilan tablet and smaller: show hamburger, hide full nav */
+@media (max-width: 1024px) {
+  /* show the nav button container and the icon */
+  .navTombol {
+    display: block;
+    z-index: 1200;
+  }
+  #bars {
+    display: block;
+    color: var(--text);
+    font-size: 30px;
+    cursor: pointer;
+  }
+
+  /* hide the regular nav links on smaller screens */
+
+  /* small adjustments */
+  .navbar {
+    padding: 8px 24px;
+  }
+}
+
+/* Tampilan Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .landPage {
+    padding: 30px;
+  }
+  .navTombol {
+    display: block;
+    z-index: 1200;
+  }
+  #bars {
+    display: block;
+    color: var(--text);
+    font-size: 28px;
+    cursor: pointer;
+  }
+
+  /* Setup mobile menu for tablet */
+  .nav-menu {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    background-color: rgba(var(--support-rgb), 0.95);
+    width: 220px;
+    padding: 20px;
+    border-radius: 30px 0px 0px 30px;
+    box-shadow: 0 0px 10px rgba(var(--primary-rgb), 0.3);
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    backdrop-filter: blur(10px);
+    gap: 20px;
+  }
+
+  .nav-menu.active {
+    transform: translateX(0%);
+  }
+
+  .nav-menu a {
+    font-size: 18px;
+    color: var(--bg);
+  }
+
+  /* small adjustments */
+  .navbar {
+    padding: 8px 20px;
+  }
+  .navbar .logo img {
+    width: 200px;
+  }
+
+  .landPage {
+    flex-direction: column-reverse;
+    gap: 30px;
+    text-align: center;
+  }
+  .bagianKiri {
+    align-items: center;
+  }
+  .sosmed {
+    justify-content: center;
+    width: 100%;
+  }
+  .bagianKanan img {
+    width: 300px;
+  }
+  #Visi {
+    gap: 30px;
+  }
+
+  .titleVisi {
+    width: 70%;
+  }
+  .titleVisi h1 {
+    font-size: 18px;
+  }
+  .visi {
+    width: 70%;
+  }
+
+  /* tanda kutip kiri */
+  .visi .quote-left {
+    font-size: 100px;
+  }
+
+  /* tanda kutip kanan */
+  .visi .quote-right {
+    font-size: 100px;
+  }
+
+  .awalMisi {
+    width: 85vw;
+  }
+  .awalMisi h1 {
+    font-size: 24px;
+    width: 70vw;
+  }
+
+  .awalMisi button {
+    font-size: 16px;
+  }
+
+  .misi {
+    gap: 10px;
+    margin-bottom: 100px;
+  }
+
+  .isiMisi {
+    width: 70vw;
+    padding: 20px;
+  }
+  .nomor {
+    font-size: 30px;
+    width: 120px;
+    height: 70px;
+  }
+  .isiMisi h1 {
+    font-size: 16px;
+  }
+
+  .misi2 {
+    gap: 100px;
+    margin-bottom: 100px;
+  }
+  .isiMisi2 {
+    width: 70vw;
+    padding: 20px;
+    gap: 30px;
+  }
+  .nomor2 {
+    font-size: 30px;
+    width: 120px;
+    height: 70px;
+  }
+  .isiMisi2 h1 {
+    font-size: 16px;
+  }
+
+  .proKer {
+    margin-bottom: 100px;
+  }
+  .titleProker {
+    text-align: center;
+    font-weight: 800;
+    margin-top: 100px;
+    width: 80vw;
+    background-color: var(--primary);
+    color: var(--text);
+    padding: 15px;
+    border-radius: 30px;
+  }
+
+  .titleProker h1 {
+    font-size: 20px;
+    font-weight: bolder;
+  }
+
+  .wrapper {
+    width: 90vw;
+  }
+
+  .judulProker1 {
+    width: 250px;
+    height: 200px;
+    padding: 20px;
+    gap: 20px;
+  }
+  .judulProker2 {
+    background-color: var(--accent);
+    width: 225px;
+    height: 200px;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .judulProker1 h1,
+  .judulProker2 h1 {
+    font-size: 16px;
+  }
+
+  .judulProker1 button,
+  .judulProker2 button {
+    width: 175px;
+    height: 75px;
+    padding: 10px 10px;
+  }
+
+  .isiProker1 .background1 h1,
+  .isiProker2 .background2 h1 {
+    font-size: 24px;
+  }
+
+  .footer-content {
+    gap: 0px;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .sosmedFooter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+  }
+  .nav-menu span {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+  }
+  .nav-menu span a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 800;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .sosmedFooter a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 32px;
+  }
+  .copyright {
+    border-top: 2px solid var(--primary);
+    padding-top: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--soft-gray);
+  }
+  .copyright p {
+    margin: 0;
+    font-size: 20px;
+  }
+
+  .logo img {
+    width: 150px;
+    /* Sesuaikan ukuran logo */
+  }
+}
+
+@media (min-width: 320px) and (max-width: 767px) {
+  .kosong {
+    height: 70px;
+  }
+  nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+  }
+  .kosong {
+    height: 50px;
+  }
+  .navTombol {
+    display: block;
+    z-index: 1200;
+    margin: 10px;
+  }
+  #bars {
+    font-size: 26px;
+    color: var(--text);
+    cursor: pointer;
+  }
+  .nav-menu {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    background-color: rgba(var(--support-rgb), 0.9);
+    width: 200px;
+    padding: 20px;
+    border-radius: 30px 0px 0px 30px;
+    box-shadow: 0 0px 10px rgba(var(--primary-rgb), 0.3);
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    backdrop-filter: blur(10px);
+  }
+  .nav-menu.active {
+    transform: translateX(0%);
+  }
+  .landPage {
+    padding: 30px;
+  }
+  .navbar {
+    padding: 8px 20px;
+  }
+  .navbar .logo img {
+    width: 200px;
+  }
+  .salam {
+    font-size: 35px;
+    margin-bottom: -15px;
+  }
+  .text {
+    font-size: 16px;
+    margin-bottom: -20px;
+  }
+  /* small adjustments */
+
+  .landPage {
+    flex-direction: column-reverse;
+    /* gap: 10px; */
+    text-align: center;
+  }
+  .bagianKiri {
+    align-items: center;
+    /* line-height: 1; */
+  }
+  .sosmed {
+    justify-content: center;
+    width: 100%;
+  }
+  .sosmed i {
+    font-size: 40px;
+  }
+  .bagianKanan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px; /* Berikan ruang cukup untuk animasi float */
+  }
+  .bagianKanan img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    animation: float 5s ease-in-out infinite;
+    z-index: 100;
+  }
+  .bagianKiri .text {
+    font-size: 16px;
+  }
+  .btn {
+    gap: 20px;
+    margin-top: 0px;
+  }
+
+  .btn a button {
+    font-size: 12px;
+    padding: 10px 15px;
+  }
+
+  #Visi {
+    gap: 30px;
+  }
+
+  .titleVisi {
+    width: 70%;
+    padding: 10px;
+  }
+  .titleVisi h1 {
+    font-size: 12px;
+  }
+  .visi {
+    width: 80%;
+    margin-top: 0;
+  }
+  /* target the element with class 'isi-visi' (more specific than .visi h1) */
+  .visi .isi-visi {
+    font-size: 17px;
+  }
+
+  /* tanda kutip kiri */
+  .visi .quote-left {
+    font-size: 50px;
+    left: -1px;
+    top: -20px;
+  }
+
+  /* tanda kutip kanan */
+  .visi .quote-right {
+    font-size: 50px;
+    right: 10px;
+    bottom: -50px;
+  }
+
+  .awalMisi {
+    width: 85vw;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+  }
+  .awalMisi h1 {
+    font-size: 14px;
+    width: 80vw;
+    text-align: center;
+  }
+
+  .awalMisi a button {
+    font-size: 12px;
+    width: 140px;
+    height: 50px;
+    padding: 10px 15px;
+    border: 3px solid var(--support);
+  }
+
+  .misi {
+    gap: 10px;
+    margin-bottom: 50px;
+  }
+
+  .isiMisi {
+    width: 80vw;
+    padding: 10px;
+    gap: 10px;
+  }
+  .nomor {
+    font-size: 20px;
+    width: 120px;
+    height: 50px;
+  }
+  .isiMisi h1 {
+    font-size: 12px;
+  }
+
+  .misi2 {
+    gap: 10px;
+    margin-bottom: 50px;
+  }
+  .isiMisi2 {
+    width: 80vw;
+    padding: 10px;
+    gap: 10px;
+  }
+  .nomor2 {
+    font-size: 20px;
+    width: 120px;
+    height: 50px;
+  }
+  .isiMisi2 h1 {
+    font-size: 12px;
+  }
+
+  .proKer {
+    margin-bottom: 100px;
+  }
+  .titleProker {
+    text-align: center;
+    font-weight: 800;
+    margin-top: 100px;
+    width: 80vw;
+    background-color: var(--primary);
+    color: var(--text);
+    padding: 15px;
+    border-radius: 30px;
+  }
+
+  .titleProker h1 {
+    font-size: 15px;
+    font-weight: bolder;
+  }
+
+  .wrapper {
+    width: 90vw;
+  }
+
+  .judulProker1 {
+    width: 250px;
+    height: 200px;
+    padding: 20px;
+    gap: 20px;
+  }
+  .judulProker2 {
+    background-color: var(--accent);
+    width: 250px;
+    height: 200px;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .judulProker1 h1,
+  .judulProker2 h1 {
+    font-size: 16px;
+    padding: 10px 10px;
+  }
+
+  .judulProker1 button,
+  .judulProker2 button {
+    width: 175px;
+    height: 75px;
+    padding: 5px 5px;
+    margin-bottom: 5px;
+  }
+
+  .isiProker1 .background1,
+  .isiProker2 .background2 {
+    width: 90%;
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  .isiProker1 .background1 h1,
+  .isiProker2 .background2 h1 {
+    font-size: 12px;
+    padding: 10px 0px;
+    line-height: 1.5;
+  }
+
+  .isiProker1 .background1 .tutup,
+  .isiProker2 .background2 .tutup {
+    top: 10px;
+    right: 10px;
+    padding: 5px 15px 0px 15px;
+    font-size: 10px;
+    width: 75px;
+    height: 30px;
+  }
+
+  .footer-content {
+    gap: 0px;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .sosmedFooter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .footer-content .nav-menu {
+    display: none;
+  }
+
+  .sosmedFooter a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 32px;
+  }
+  .copyright {
+    border-top: 2px solid var(--primary);
+    padding-top: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--soft-gray);
+  }
+  .copyright p {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .logo img {
+    width: 150px;
+    /* Sesuaikan ukuran logo */
+  }
+}
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(20px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
